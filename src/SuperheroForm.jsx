@@ -98,6 +98,7 @@ const SuperheroForm = () => {
         <button className="submit-btn" type="submit" disabled={validity()}>
           Join the League
         </button>
+        <p>The count is {count}</p>
       </form>
     </div>
   );

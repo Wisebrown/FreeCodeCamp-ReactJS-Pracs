@@ -1,6 +1,9 @@
-import { useState, useEffect, useRef } from "react";
-
+import { useState, useEffect, useRef, useContext } from "react";
+// import { dataContext } from "./App";
+import {dataContext} from "./ContextProvider";
 export const OTPGenerator = () => {
+    const {count, setCount} = useContext(dataContext);
+
   const [password, setPassword] = useState("");
   const [countdown, setCountdown] = useState(0);
   const [isTimerRunning, setIsTimerRunning] = useState(false);
@@ -63,6 +66,7 @@ export const OTPGenerator = () => {
       >
         Generate OTP
       </button>
+      <p>{`This count is brought by Context API, Count: ${count}`}</p>
     </div>
   );
 };
