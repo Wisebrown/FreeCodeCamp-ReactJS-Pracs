@@ -1,4 +1,4 @@
-import useCountStore from './countStore';
+import useCountStore from './store/countStore';
 
 const CounterDiplayer = () => {
     const {count, increment, decrement} = useCountStore();
