@@ -1,9 +1,7 @@
 import { useState, useEffect, useRef, useContext } from "react";
 // import { dataContext } from "./App";
 import {dataContext} from "./ContextProvider";
-export const OTPGenerator = () => {
-    const {count, setCount} = useContext(dataContext);
-
+export const OTPGenerator = ({ count }) => {
   const [password, setPassword] = useState("");
   const [countdown, setCountdown] = useState(0);
   const [isTimerRunning, setIsTimerRunning] = useState(false);
